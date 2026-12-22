@@ -1,4 +1,4 @@
-# TaxRAG: Local-First RAG Assistant for Indian Income Tax (AY 2026-27)
+# TaxRAG: Local-First RAG Assistant for Indian Income Tax 
 
 Ask questions about Indian tax documents, get answers with sources, and compare the old and new tax regimes from a Form 16. Everything runs on your own machine with **Qwen 3.5 4B** through Ollama, so no tax data is sent to a cloud LLM API.
 
