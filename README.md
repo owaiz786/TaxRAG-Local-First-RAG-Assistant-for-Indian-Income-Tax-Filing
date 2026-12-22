@@ -88,7 +88,6 @@ python app.py form16.pdf      # compare regimes, then ask questions
 - [ ] Retrieval evaluation set with recall@5
 - [ ] Automated tests for the tax engine
 - [ ] AIS / Form 26AS mismatch detection
-- [ ] Support for the Income-tax Act, 2025 (Tax Year 2026-27)
 - [ ] Web interface
 
 ## Disclaimer
